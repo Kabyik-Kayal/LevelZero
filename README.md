@@ -2,7 +2,7 @@
 
 **LevelZero** is a desktop role-playing game where YOU are the main character! 
 
-**Live Website:** [https://www.kabyik.dev/LevelZero/](https://www.kabyik.dev/LevelZero/)
+**Live Website:** [https://www.kabyik.in/LevelZero/](https://www.kabyik.in/LevelZero/)
 
 Instead of fighting dragons in a fantasy world, LevelZero turns your actual, real-life goals and daily routines into an RPG. Complete your daily quests, build strong habits, earn gold, and level up your real-life attributes. 
 
